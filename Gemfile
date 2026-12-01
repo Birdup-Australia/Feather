@@ -13,6 +13,6 @@ gem "rubocop", "~> 1.21"
 gem "rubocop-rspec", "~> 3.0"
 
 gem "vcr", "~> 6.0"
-gem "webmock", "~> 3.0"
+gem "webmock", "~> 4.0"
 
 gem "simplecov", "~> 1.0", require: false
